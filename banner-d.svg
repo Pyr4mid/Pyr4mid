@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Fourth Pyramid">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1117"/><stop offset="1" stop-color="#1a1526"/></linearGradient>
+<radialGradient id="halo" cx="0.86" cy="0.5" r="0.55">
+<stop offset="0" stop-color="#6f5fd0" stop-opacity="0.55"/><stop offset="1" stop-color="#6f5fd0" stop-opacity="0"/>
+</radialGradient>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="260" rx="14" fill="url(#halo)"/>
+<rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#8b7cf6" stroke-opacity="0.22"/>
+<g stroke="#8b7cf6" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft)" opacity="0.35"><path d="M1030.0 79.0 L1088.0 181.0 L972.0 181.0 Z"/>
+<line x1="1030.0" y1="79.0" x2="1030.0" y2="181.0"/>
+<line x1="1005.6" y1="121.8" x2="1054.4" y2="121.8"/>
+<line x1="988.2" y1="152.4" x2="1071.8" y2="152.4"/></g>
+<g stroke="#8b7cf6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M1030.0 79.0 L1088.0 181.0 L972.0 181.0 Z"/>
+<line x1="1030.0" y1="79.0" x2="1030.0" y2="181.0"/>
+<line x1="1005.6" y1="121.8" x2="1054.4" y2="121.8"/>
+<line x1="988.2" y1="152.4" x2="1071.8" y2="152.4"/></g>
+<text x="72" y="122" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="6.5" fill="#eae7f2">FOURTH PYRAMID</text>
+<text x="74" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="4.5" fill="#9b94b3">ANDROID · TELEGRAM · WEB</text>
+</svg>
